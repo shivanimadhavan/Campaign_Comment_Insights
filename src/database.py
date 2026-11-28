@@ -1,4 +1,9 @@
 
+"""Defines the SQLite database structure using SQLAlchemy.
+Manages database connections and tables for campaigns, products,
+posts, comments, AI classifications, and FDA reactions.
+"""
+
 from pathlib import Path
 
 from sqlalchemy import (

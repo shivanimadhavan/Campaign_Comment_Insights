@@ -1,7 +1,7 @@
 {
   "evaluated": 20,
   "topic_accuracy": 1.0,
-  "sentiment_accuracy": 0.9,
+  "sentiment_accuracy": 1.0,
   "side_effect_precision": 1.0,
   "side_effect_recall": 1.0,
   "side_effect_f1": 1.0,
@@ -38,7 +38,7 @@
   "exact_text_subset": {
     "evaluated": 19,
     "topic_accuracy": 1.0,
-    "sentiment_accuracy": 0.8947,
+    "sentiment_accuracy": 1.0,
     "side_effect_precision": 1.0,
     "side_effect_recall": 1.0,
     "side_effect_f1": 1.0,

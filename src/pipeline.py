@@ -1,7 +1,8 @@
-"""Validated, rerunnable ingestion of WEFRA LIFE delivery_N CSV folders.
-
-This stage deliberately does not call Gemini or openFDA. Original CSVs are read-only.
+"""Processes and loads incoming CSV deliveries into SQLite.
+Cleans and validates data, removes duplicates, inserts or updates
+records, maintains relationships, and generates ingestion reports.
 """
+
 import hashlib
 import json
 import re

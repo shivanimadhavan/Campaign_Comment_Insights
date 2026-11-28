@@ -65,16 +65,16 @@
     }
   },
   "actions": {
-    "inserted": 0,
+    "inserted": 3114,
     "updated": 0,
-    "unchanged": 3084,
-    "skipped_older": 30
+    "unchanged": 0,
+    "skipped_older": 0
   },
   "relationships": {
     "campaigns_missing_product": 0,
     "posts_missing_campaign": 0,
-    "comments_missing_post": 29,
-    "comments_blank_text": 47,
+    "comments_missing_post": 25,
+    "comments_blank_text": 42,
     "sqlite_foreign_key_violations": 0
   },
   "normalizations": [

@@ -1,4 +1,8 @@
-"""Export only verified, current classifications in the exact required schema."""
+"""Exports valid, up-to-date AI classifications from SQLite to CSV.
+Excludes blank comments and missing or outdated predictions,
+producing the required classified_comments.csv output.
+"""
+
 import csv
 from pathlib import Path
 from sqlalchemy import select

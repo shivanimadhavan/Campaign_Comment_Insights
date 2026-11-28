@@ -1,10 +1,6 @@
-"""Explore and audit WEFRA LIFE CSV deliveries (read-only).
-
-Run from the project root:
-    python src/explore_data.py
-
-Finds delivery_1, delivery_2, delivery_3, ... automatically. The script
-reports issues but NEVER edits input CSVs or writes to the database.
+"""Explores incoming CSV deliveries to identify data-quality issues.
+Reports missing values, duplicates, conflicting IDs, and broken
+relationships without modifying the original data.
 """
 
 from pathlib import Path
@@ -90,7 +86,7 @@ def main() -> None:
     if not folders:
         raise SystemExit(f"No delivery_N folders found under {DATA_DIR}")
 
-    # Parent IDs present in earlier deliveries (delivery 2 may omit products.csv).
+    # Parent IDs present in earlier deliveries
     known_ids = {filename: set() for filename in PRIMARY_KEYS}
 
     for folder in folders:

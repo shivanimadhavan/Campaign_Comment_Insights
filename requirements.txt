@@ -1,0 +1,10 @@
+pandas
+SQLAlchemy
+pydantic>=2.0
+python-dotenv
+google-genai
+requests
+streamlit
+plotly
+pytest
+streamlit-aggrid

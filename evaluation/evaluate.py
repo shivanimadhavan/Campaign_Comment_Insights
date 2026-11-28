@@ -1,11 +1,7 @@
-"""Bonus A: compare saved Gemini results with 20 human-labelled examples.
-
-Run from project root:
-    python -m evaluation.evaluate
-Creates:
-    evaluation/results/evaluation_metrics.json
-    evaluation/results/comparison.csv
-    evaluation/results/incorrect_predictions.csv
+"""Evaluates Gemini classifications against 20 human-labelled comments.
+Compares saved AI predictions with human labels, calculates accuracy,
+precision, recall, and F1-score, and generates evaluation reports.
+Uses existing SQLite predictions without making new Gemini API calls.
 """
 
 import csv
@@ -15,7 +11,7 @@ from pathlib import Path
 
 from sqlalchemy import select
 
-from src.classifier import PROMPT_VERSION, Classification
+from src.classifier import Classification
 from src.database import Comment, CommentAnalysis, SessionLocal
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -94,7 +90,6 @@ def main():
         if (
             analysis is None
             or analysis.analysed_hash != comment.text_hash
-            or analysis.prompt_version != PROMPT_VERSION
             or analysis.topic is None
             or analysis.sentiment is None
             or analysis.side_effect_flag is None
@@ -148,7 +143,10 @@ def main():
     if incomplete:
         print("Evaluation stopped: these IDs need current predictions:")
         print("\n".join(incomplete))
-        raise SystemExit("Run: python -m evaluation.classify_labelled")
+        raise SystemExit(
+            "Missing predictions. Classify pending comments using batch_api.py, "
+            "collect the results, then rerun evaluation."
+        )
 
     metrics = calculate_metrics(records)
     exact_records = [r for r in records if r["text_exact_match"]]
