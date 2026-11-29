@@ -100,6 +100,7 @@ def load_data():
             select(
                 Comment.comment_id.label("comment_id"), Comment.comment_text.label("comment_text"),
                 Comment.source_post_id.label("source_post_id"), Comment.post_id.label("post_id"),
+                Post.platform.label("platform"),
                 Comment.text_hash.label("text_hash"),
                 Campaign.campaign_name.label("campaign_name"),
                 Product.product_name.label("product_name"),
@@ -261,9 +262,10 @@ elif page == "Safety Monitoring":
 elif page == "Human Review":
     heading("Human Review", "Comments flagged as possibly describing adverse effects")
     flagged = df[df["flagged"]].copy()
+    flagged["post_id"] = flagged["post_id"].fillna(flagged["source_post_id"])
 
     display_columns = [
-        "comment_id", "comment_text", "reason", "campaign_name", "product_name",
+        "comment_id", "post_id", "platform", "comment_text", "reason", "campaign_name", "product_name",
     ]
     with st.container(border=True):
         st.subheader("Needs human review")
@@ -271,7 +273,8 @@ elif page == "Human Review":
             st.info("No current flagged comments are available.")
         else:
             labels = {
-                "comment_id": "Comment ID", "comment_text": "Comment text",
+                "comment_id": "Comment ID", "post_id": "Post ID", "platform": "Platform",
+                "comment_text": "Comment text",
                 "reason": "Reason", "campaign_name": "Campaign", "product_name": "Product",
             }
             from st_aggrid import AgGrid, GridOptionsBuilder
@@ -288,6 +291,8 @@ elif page == "Human Review":
                 suppressHeaderFilterButton=False,
             )
             builder.configure_column("Comment ID", width=145)
+            builder.configure_column("Post ID", width=145)
+            builder.configure_column("Platform", width=145)
             builder.configure_column("Comment text", width=420, wrapText=True, autoHeight=True)
             builder.configure_column("Reason", width=420, wrapText=True, autoHeight=True)
             builder.configure_column("Campaign", width=240)

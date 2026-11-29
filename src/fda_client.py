@@ -1,9 +1,6 @@
 
 """Fetch aggregate adverse-event reaction counts from openFDA into SQLite.
 
-Run from project root: python -m src.fda_client
-openFDA requires no key; Gemini filtering uses the project .env.
-
 These are reported adverse-event counts, not reaction rates
 or proof that a drug caused a reaction.
 """
