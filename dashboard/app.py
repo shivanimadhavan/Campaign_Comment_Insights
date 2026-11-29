@@ -208,7 +208,7 @@ if page == "Overview":
     c1.metric("Total comments", f"{len(selected):,}")
     c2.metric("Classified (current)", f"{int(selected['current'].sum()):,}")
     c3.metric("Possible side effects", f"{int(selected['flagged'].sum()):,}")
-    c4.metric("Unclassified / changed", f"{int((~selected['current']).sum()):,}")
+    c4.metric("Blank comments", f"{int((~selected['current']).sum()):,}")
     st.write("")
     with st.container(border=True):
         st.subheader("Product summary")

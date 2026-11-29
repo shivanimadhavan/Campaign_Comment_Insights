@@ -266,7 +266,7 @@ def process_delivery(folder):
                     elif model is Post:
                         cid = clean(row['campaign_id'])
                         platform = clean(row['platform'])
-                        aliases = {'insta':'Instagram','instagram':'Instagram','facebook':'Facebook','tiktok':'TikTok','youtube':'YouTube'}
+                        aliases = {'insta':'Instagram','instagram':'Instagram','ig': 'Instagram','facebook':'Facebook', 'fb': 'Facebook','tiktok':'TikTok','tt':'TikTok','youtube':'YouTube','yt': 'YouTube'}
                         values = dict(post_id=ident,source_campaign_id=cid,
                                       campaign_id=cid if cid and session.get(Campaign,cid) else None,
                                       platform=aliases.get(platform.lower(),platform) if platform else None,

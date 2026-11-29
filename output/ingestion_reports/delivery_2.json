@@ -53,9 +53,9 @@
     }
   },
   "actions": {
-    "inserted": 0,
-    "updated": 0,
-    "unchanged": 518,
+    "inserted": 449,
+    "updated": 30,
+    "unchanged": 39,
     "skipped_older": 0
   },
   "relationships": {
