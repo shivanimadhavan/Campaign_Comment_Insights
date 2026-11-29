@@ -1,0 +1,27 @@
+{
+  "id": "8efe7d54da5f",
+  "stage": "collected",
+  "model": "gemini-3.5-flash-lite",
+  "prompt_version": "f8de7edd3d2ca14cf7ab0a3c6f6e2286d89fb9ae954d734e1cf1da7f2cdd2ec7",
+  "delivery": "all imported comments",
+  "count": 7,
+  "group_size": 10,
+  "groups": {
+    "wefra_8efe7d54da5f_00000": {
+      "CM000692": "dc645e131b1434a4d6bddac67341b2a5b444533ac59bc623ae83b59f7cdb3ef1",
+      "CM000693": "e72e79bf317630d679f5831641ed85c7a9c34d2be9065c584026eb9f7bc15216",
+      "CM000694": "6e446543e0642306e0cbc223279454f03ef4514c4819338daf984e0c3fc736a3",
+      "CM000695": "bd8c5e8940fb6f45a5a9f90db44cb671343a80606bc4e94c4ab8ff4f45c93d26",
+      "CM000696": "d690129754f6d732a9fb9679b1c7390c595289345b3361be6814c7c70d044fbf",
+      "CM000697": "ae949cd3c5fa07ca56b42ad4a24dd184bc80ce6fa44404acd09a5cc43911bd73",
+      "CM000698": "713a81a58f8e22bc6ad15cb3c10ff28f09a88e615f4537f86c82e5bafeea9ceb"
+    }
+  },
+  "request_file": "C:\\Wefra_Assessment\\Campaign_Comment_Insights\\output\\gemini_batch_jobs\\8efe7d54da5f\\requests.jsonl",
+  "job_name": "batches/yux7zrgixdihabaozdzq4pva3lu0g6ntm8nc",
+  "uploaded_file": "files/4mbgskeot87r",
+  "imported": 7,
+  "reclassify": false,
+  "retry_of": "batches/krpveki9ltp45kjuiz6uvh38unctsnf3mjzd",
+  "failed_ids": []
+}

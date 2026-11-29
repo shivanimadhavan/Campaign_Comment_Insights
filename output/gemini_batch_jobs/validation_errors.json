@@ -1,0 +1,58 @@
+[
+  {
+    "timestamp": "2026-11-29T14:03:30+00:00",
+    "comment_id": "CM000692",
+    "text_hash": "dc645e131b1434a4d6bddac67341b2a5b444533ac59bc623ae83b59f7cdb3ef1",
+    "attempt": 1,
+    "job_name": "batches/krpveki9ltp45kjuiz6uvh38unctsnf3mjzd",
+    "error": "Validation error on output line 69: 1 validation error for Classification\n  Value error, side_effect topic and flag must agree [type=value_error, input_value={'topic': 'price_availabi...ty has no side effect.\"}, input_type=dict]\n    For further information visit https://errors.pydantic.dev/2.14/v/value_error"
+  },
+  {
+    "timestamp": "2026-11-29T14:03:30+00:00",
+    "comment_id": "CM000693",
+    "text_hash": "e72e79bf317630d679f5831641ed85c7a9c34d2be9065c584026eb9f7bc15216",
+    "attempt": 1,
+    "job_name": "batches/krpveki9ltp45kjuiz6uvh38unctsnf3mjzd",
+    "error": "Missing or unusable prediction"
+  },
+  {
+    "timestamp": "2026-11-29T14:03:30+00:00",
+    "comment_id": "CM000694",
+    "text_hash": "6e446543e0642306e0cbc223279454f03ef4514c4819338daf984e0c3fc736a3",
+    "attempt": 1,
+    "job_name": "batches/krpveki9ltp45kjuiz6uvh38unctsnf3mjzd",
+    "error": "Missing or unusable prediction"
+  },
+  {
+    "timestamp": "2026-11-29T14:03:30+00:00",
+    "comment_id": "CM000695",
+    "text_hash": "bd8c5e8940fb6f45a5a9f90db44cb671343a80606bc4e94c4ab8ff4f45c93d26",
+    "attempt": 1,
+    "job_name": "batches/krpveki9ltp45kjuiz6uvh38unctsnf3mjzd",
+    "error": "Missing or unusable prediction"
+  },
+  {
+    "timestamp": "2026-11-29T14:03:30+00:00",
+    "comment_id": "CM000696",
+    "text_hash": "d690129754f6d732a9fb9679b1c7390c595289345b3361be6814c7c70d044fbf",
+    "attempt": 1,
+    "job_name": "batches/krpveki9ltp45kjuiz6uvh38unctsnf3mjzd",
+    "error": "Missing or unusable prediction"
+  },
+  {
+    "timestamp": "2026-11-29T14:03:30+00:00",
+    "comment_id": "CM000697",
+    "text_hash": "ae949cd3c5fa07ca56b42ad4a24dd184bc80ce6fa44404acd09a5cc43911bd73",
+    "attempt": 1,
+    "job_name": "batches/krpveki9ltp45kjuiz6uvh38unctsnf3mjzd",
+    "error": "Missing or unusable prediction"
+  },
+  {
+    "timestamp": "2026-11-29T14:03:30+00:00",
+    "comment_id": "CM000698",
+    "text_hash": "713a81a58f8e22bc6ad15cb3c10ff28f09a88e615f4537f86c82e5bafeea9ceb",
+    "attempt": 1,
+    "job_name": "batches/krpveki9ltp45kjuiz6uvh38unctsnf3mjzd",
+    "error": "Missing or unusable prediction"
+  }
+]
