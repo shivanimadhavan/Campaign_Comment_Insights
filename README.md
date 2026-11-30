@@ -1,6 +1,5 @@
 # Campaign Comment Insights
 
-**WEFRA LIFE Innovation Hub — Junior Software Developer Case Study**  
 **Client:** Halvoria Pharma (fictional)  
 **Stack:** Python, SQLite, SQLAlchemy, pandas, Google Gemini Batch API, openFDA, Streamlit
 
